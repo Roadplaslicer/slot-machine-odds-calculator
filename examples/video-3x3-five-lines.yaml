@@ -1,0 +1,27 @@
+# Illustrative configuration, not the reels of any real machine.
+# Real reel strips and virtual-stop maps are not published by providers.
+name: 3x3 five-line with wild and scatter (illustrative)
+rows: 3
+wild: WILD
+scatter:
+  symbol: STAR
+  pays: {3: 5}          # paid on the total bet
+lines:                   # row index (0 = top) for each reel
+  - [1, 1, 1]
+  - [0, 0, 0]
+  - [2, 2, 2]
+  - [0, 1, 2]
+  - [2, 1, 0]
+reels:
+  - strip:           [LEAF, FRUIT, LEAF, BELL, LEAF, FRUIT, GEM, LEAF, FRUIT, CROWN, LEAF, BELL, FRUIT, LEAF, STAR, FRUIT, LEAF, BELL]
+    virtual_weights: [3,    2,     3,    2,    3,    2,     1,   3,    2,     1,     3,    2,    2,     3,    1,    2,     3,    2]
+  - strip:           [FRUIT, LEAF, BELL, LEAF, WILD, FRUIT, LEAF, GEM, LEAF, FRUIT, BELL, LEAF, CROWN, FRUIT, LEAF, STAR, BELL, LEAF]
+    virtual_weights: [2,     3,    2,    3,    1,    2,     3,    1,   3,    2,     2,    3,    1,     2,     3,    1,    2,    3]
+  - strip:           [LEAF, BELL, FRUIT, LEAF, GEM, LEAF, FRUIT, BELL, LEAF, CROWN, FRUIT, LEAF, WILD, BELL, LEAF, FRUIT, STAR, LEAF]
+    virtual_weights: [3,    2,    2,     3,    1,   3,    2,     2,    3,    1,     2,     3,    1,    2,    3,    2,     1,    3]
+paytable:
+  - {pattern: [CROWN, CROWN, CROWN], pay: 250}
+  - {pattern: [GEM, GEM, GEM], pay: 60}
+  - {pattern: [BELL, BELL, BELL], pay: 20}
+  - {pattern: [FRUIT, FRUIT, FRUIT], pay: 10}
+  - {pattern: [LEAF, LEAF, LEAF], pay: 4}

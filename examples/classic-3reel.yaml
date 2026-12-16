@@ -1,0 +1,22 @@
+# Illustrative configuration, not the reels of any real machine.
+# Real reel strips and virtual-stop maps are not published by providers.
+name: Classic 3-reel, one line (illustrative)
+rows: 1
+groups:
+  ANYBAR: [BAR3, BAR2, BAR1]
+reels:
+  - strip:           [SEVEN, BLANK, BAR1, BLANK, CHERRY, BLANK, BAR2, BLANK, CHERRY, BLANK, BAR3, BLANK, BAR1, BLANK, CHERRY, BLANK, BAR2, BLANK, BAR1, BLANK, CHERRY, BLANK]
+    virtual_weights: [1,     4,     3,    4,     3,      4,     3,    4,     3,      4,     1,    4,     3,    4,     3,      4,     3,    4,     3,    4,     3,      4]
+  - strip:           [BLANK, SEVEN, BLANK, BAR1, BLANK, CHERRY, BLANK, BAR2, BLANK, BAR3, BLANK, BAR1, BLANK, CHERRY, BLANK, BAR2, BLANK, BAR1, BLANK, CHERRY, BLANK, BAR1]
+    virtual_weights: [4,     1,     4,     3,    4,     3,      4,     3,    4,     1,    4,     3,    4,     3,      4,     3,    4,     3,    4,     3,      4,     3]
+  - strip:           [BLANK, BAR1, BLANK, SEVEN, BLANK, BAR2, BLANK, CHERRY, BLANK, BAR1, BLANK, BAR3, BLANK, BAR2, BLANK, BAR1, BLANK, CHERRY, BLANK, BAR1, BLANK, BAR2]
+    virtual_weights: [5,     3,    5,     1,     5,    3,    5,      3,      5,    3,    5,     1,    5,    3,    5,     3,    5,      3,      5,    3,    5,     3]
+paytable:
+  - {pattern: [SEVEN, SEVEN, SEVEN], pay: 1500}
+  - {pattern: [BAR3, BAR3, BAR3], pay: 300}
+  - {pattern: [BAR2, BAR2, BAR2], pay: 150}
+  - {pattern: [BAR1, BAR1, BAR1], pay: 60}
+  - {pattern: [ANYBAR, ANYBAR, ANYBAR], pay: 12}
+  - {pattern: [CHERRY, CHERRY, CHERRY], pay: 30}
+  - {pattern: [CHERRY, CHERRY, "*"], pay: 8}
+  - {pattern: [CHERRY, "*", "*"], pay: 2}
